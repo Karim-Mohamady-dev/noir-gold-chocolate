@@ -1,1 +1,177 @@
-{"app":{"demo":"Demo data","demoNote":"Demo store — no real orders or payments.","name":"Noir & Gold"},"cart":{"addBox":"Add gift box to cart","boxAdded":"Gift box added to cart","checkout":"Checkout (demo)","checkoutDemo":"This is a demo checkout — no payment is taken and no order is placed.","close":"Close cart","continueShopping":"Continue shopping","empty":"Your cart is empty.","emptyHint":"Add a bar or a gift box to get started.","orderConfirmed":"Order confirmed — thank you!","orderNumber":"Demo order","quantity":"Quantity","remove":"Remove","subtotal":"Subtotal","title":"Your cart"},"craft":{"step1":{"desc":"We buy single-origin cacao directly from small farms in Ecuador, Ghana and Peru, paying above fair-trade rates.","title":"Source"},"step2":{"desc":"Beans are roasted in small batches until the first crack, unlocking deep notes of fruit, spice and molasses.","title":"Roast"},"step3":{"desc":"Slow conching for 72 hours turns the cacao into silk — smooth, round and never bitter.","title":"Conche"},"step4":{"desc":"Careful tempering gives every bar its mirror shine and that clean, satisfying snap.","title":"Temper"},"step5":{"desc":"Each bar is wrapped by hand in gold foil and cream paper, ready to be given — or kept.","title":"Wrap"},"subtitle":"Five slow steps, one golden bar. Tap a step to see how it is made.","title":"Our craft"},"footer":{"invalidEmail":"Please enter a valid email address.","newsletterText":"First taste of new bars, limited editions and gifting ideas — once a month, no noise.","newsletterTitle":"Join the Golden List","placeholder":"Your email address","rights":"Noir & Gold — an original demo rebuild. All products and prices are demo data.","subscribe":"Subscribe","subscribed":"Welcome to the Golden List — check your inbox."},"gifting":{"addBox":"Add this box to cart","boxAdded":"Gift box added to your cart","boxFee":"Box & ribbon","chooseBars":"Choose any 3 bars","clear":"Clear box","empty":"Pick 3 bars below to build your gift box.","picked":"picked","subtitle":"Build a box of any three bars, wrapped in gold foil with a hand-written card.","title":"Build a gift box","total":"Box total","yourBox":"Your gift box"},"hero":{"badge":"Single-origin · Bean to bar","explore":"Our craft","orderNow":"Order now","stat1Label":"Single-origin farms","stat1Value":"12","stat2Label":"Hours of conching","stat2Value":"72","stat3Label":"Cacao, at its purest","stat3Value":"100%","subtitle":"Single-origin cacao, finished by hand. Dark, milk and white bars, truffles and gift boxes — made slowly, wrapped in gold.","title":"Bean to Bar, Crafted in Gold.","visualCaption":"Cacao pods & a hand-tempered bar"},"nav":{"bars":"Bars","cart":"Cart","close":"Close menu","gifts":"Gifts","menu":"Menu","searchPlaceholder":"Search chocolate…","story":"Story"},"products":{"addToCart":"Add to cart","added":"Added","all":"All","cacao":"cacao","dark":"Dark","gifts":"Gifts","milk":"Milk","noResults":"No chocolate matches your search.","noResultsHint":"Try another word, or clear the search.","notes":"Tasting notes","subtitle":"Small-batch bars, truffles and gift boxes. Every price is a demo price.","title":"The collection","white":"White"}}
+{
+  "nav": {
+    "links": [
+      "Bars",
+      "The kitchen",
+      "Order"
+    ],
+    "cta": "Order a box",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Bean to bar · Cairo",
+    "title": "Cocoa, sugar, nothing else.",
+    "subtitle": "Noir & Or makes four bars from single-origin beans, roasted in a 12 kg drum in Ard El Lewa. Two ingredients, three days of conching, and a wrapper printed two streets away.",
+    "specs": [
+      {
+        "label": "Cacao",
+        "value": "72% – 100%"
+      },
+      {
+        "label": "Origins",
+        "value": "Four"
+      },
+      {
+        "label": "Batch",
+        "value": "400 bars"
+      }
+    ],
+    "cta": "See the four",
+    "photoAlt": "A broken chocolate bar on a dark surface"
+  },
+  "rail": {
+    "eyebrow": "The bar",
+    "title": "Photographed on the bench, not in a studio",
+    "items": [
+      {
+        "caption": "Cocoa nibs, Ecuador"
+      },
+      {
+        "caption": "The 12 kg drum"
+      },
+      {
+        "caption": "Tempering, by hand"
+      },
+      {
+        "caption": "Wrapping, 400 a batch"
+      }
+    ]
+  },
+  "specs": {
+    "eyebrow": "What is inside",
+    "title": "Read the wrapper",
+    "rows": [
+      {
+        "label": "Ingredients",
+        "value": "Cocoa beans, cane sugar. Nothing else."
+      },
+      {
+        "label": "Cacao",
+        "value": "72% Ecuador, 70% Uganda, 85% Tanzania, 100% Peru"
+      },
+      {
+        "label": "Conching",
+        "value": "72 hours in a granite melangeur"
+      },
+      {
+        "label": "Weight",
+        "value": "70 g per bar"
+      },
+      {
+        "label": "Shelf life",
+        "value": "12 months from the batch date"
+      },
+      {
+        "label": "Allergens",
+        "value": "Packed in a room that handles nuts"
+      }
+    ]
+  },
+  "craft": {
+    "eyebrow": "The kitchen",
+    "title": "Three days of conching is not a marketing line",
+    "body": "Beans arrive in 60 kg sacks, get sorted by hand, roasted for 22 minutes, cracked and winnowed, then ground for three days. The melangeur runs from Monday morning to Thursday afternoon.",
+    "body2": "Tempering is done on a marble slab because a machine that costs less than the slab does it worse. Every batch is tasted at day one, day two and day three.",
+    "photoAlt": "Chocolate being tempered on a marble slab",
+    "photoAlt2": "Cocoa beans being sorted by hand",
+    "caption": "Ard El Lewa, batch 118"
+  },
+  "lineup": {
+    "eyebrow": "The four",
+    "title": "Four bars, four origins",
+    "intro": "Each bar is stamped with its batch number. When a harvest runs out we change the origin, not the recipe.",
+    "items": [
+      {
+        "name": "Ecuador 72",
+        "meta": "Red fruit · 70 g",
+        "detail": "The one to start with. Blackcurrant and a long finish, sweet enough for a first bar and interesting enough for the tenth.",
+        "price": "EGP 240"
+      },
+      {
+        "name": "Uganda 70",
+        "meta": "Coffee · 70 g",
+        "detail": "Roasted harder than the rest, so it tastes of coffee and dark caramel. Our best seller for two years.",
+        "price": "EGP 230"
+      },
+      {
+        "name": "Tanzania 85",
+        "meta": "Citrus · 70 g",
+        "detail": "Sharp, almost lemony, with very little sugar. People either love it or hand it back.",
+        "price": "EGP 250"
+      }
+    ]
+  },
+  "enquire": {
+    "eyebrow": "Order",
+    "title": "Boxes of six and twelve",
+    "body": "Tell us which bars and where you are. We ship across Egypt in two days, chilled in summer.",
+    "note": "No card taken here. We send a payment link with the order."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Which bars, and where",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Six bars: 3 Ecuador, 3 Uganda. Maadi.",
+    "submit": "Request a box",
+    "success": "Request received. We reply with a payment link and a ship date.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Noir & Or is a bean-to-bar kitchen in Ard El Lewa making four two-ingredient chocolate bars in batches of 400.",
+    "columns": [
+      {
+        "title": "Bars",
+        "links": [
+          "Ecuador 72",
+          "Uganda 70",
+          "Tanzania 85",
+          "Peru 100"
+        ]
+      },
+      {
+        "title": "Kitchen",
+        "links": [
+          "The drum",
+          "Sourcing",
+          "Wholesale"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Order",
+          "Visit by appointment",
+          "Instagram"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Noir & Or, Cairo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "NOIR & OR — Cocoa, sugar, nothing else.",
+    "description": "Noir & Or makes four bars from single-origin beans, roasted in a 12 kg drum in Ard El Lewa. Two ingredients, three days of conching, and a wrapper printed two streets away."
+  }
+}
