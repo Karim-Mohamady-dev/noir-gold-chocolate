@@ -87,7 +87,7 @@ export const en = {
     "body": "Beans arrive in 60 kg sacks, get sorted by hand, roasted for 22 minutes, cracked and winnowed, then ground for three days. The melangeur runs from Monday morning to Thursday afternoon.",
     "body2": "Tempering is done on a marble slab because a machine that costs less than the slab does it worse. Every batch is tasted at day one, day two and day three.",
     "photoAlt": "Chocolate being tempered on a marble slab",
-    "photoAlt2": "Cocoa beans being sorted by hand",
+    "photoAlt2": "Cocoa pods in a wicker basket at harvest",
     "caption": "Ard El Lewa, batch 118"
   },
   "lineup": {
@@ -267,7 +267,7 @@ const ar: Dict = {
     "body": "تصل الحبوب في أكياس ٦٠ كجم، تُفرز باليد، تُحمّص ٢٢ دقيقة، تُكسر وتُنقّى، ثم تُطحن ثلاثة أيام. المطحنة تعمل من صباح الاثنين إلى عصر الخميس.",
     "body2": "التبريد يتم على لوح رخام لأن آلة أرخص من اللوح تفعله أسوأ. وكل دفعة تُتذوق في اليوم الأول والثاني والثالث.",
     "photoAlt": "شوكولاتة تُبرّد على لوح رخام",
-    "photoAlt2": "حبوب كاكاو تُفرز باليد",
+    "photoAlt2": "قرون كاكاو في سلة قشّية عند الحصاد",
     "caption": "أرض اللواء، الدفعة ١١٨"
   },
   "lineup": {
